@@ -1,6 +1,6 @@
 # Naming convention
 
-> **Locked revision 5.01a** (2026-10-28) · status: **Adopted** · page last revised in 5.00 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/naming-convention.md)
+> **Locked revision 5.01b** (2026-10-28) · status: **Adopted** · page last revised in 5.00 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/naming-convention.md)
 
 ## Survey directories
 

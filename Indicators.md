@@ -1,6 +1,6 @@
 # Coastal change indicators (L4) and site reports
 
-> **Locked revision 5.01a** (2026-10-28) · status: **Provisional** · page last revised in 5.01 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
+> **Locked revision 5.01b** (2026-10-28) · status: **Provisional** · page last revised in 5.01 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
 
 The L4 products turn every archived survey of a location into decision-ready indicators: where the
 beach is, where its shoreline and backshore sit and move, how much sand it gains or loses, how it
