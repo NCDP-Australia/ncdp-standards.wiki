@@ -11,12 +11,6 @@ This wiki shows the **locked revision**. Drafts for the next revision are edited
 [repository](https://github.com/NCDP-Australia/ncdp-standards); see its README for how to propose a change.
 Data and maps: [ncdp.auscope.org.au](https://ncdp.auscope.org.au).
 
-## Field procedures
-
-| Page | Status | Last revised |
-|---|---|---|
-| [NCDP Field Manual](Field-Manual) | Adopted | 5.01 |
-
 ## Data standards
 
 | Page | Status | Last revised |

@@ -1,8 +1,5 @@
 **[Home](Home)**
 
-**Field procedures**
-- [NCDP Field Manual](Field-Manual)
-
 **Data standards**
 - [Data structure and processing levels](Data-Structure)
 - [Naming convention](Naming-Convention)
