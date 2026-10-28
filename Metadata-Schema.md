@@ -1,6 +1,6 @@
 # Metadata schema (v5.0)
 
-> **Locked revision 5.01** (2026-10-28) · status: **Adopted** · page last revised in 5.00 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/metadata-schema.md)
+> **Locked revision 5.01a** (2026-10-28) · status: **Adopted** · page last revised in 5.00 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/metadata-schema.md)
 
 The attributes describing a survey: the single vocabulary shared by the
 submission wizard, `metadata.json`, the QA/QC engines, the archived CSV and the
