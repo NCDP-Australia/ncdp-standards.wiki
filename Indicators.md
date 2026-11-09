@@ -1,6 +1,6 @@
 # Coastal change indicators (L4) and site reports
 
-> **Locked revision 5.01b** (2026-10-28) · status: **Provisional** · page last revised in 5.01 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
+> **Locked revision 5.02** (2026-11-06) · status: **Provisional** · page last revised in 5.02 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
 
 The L4 products turn every archived survey of a location into decision-ready indicators: where the
 beach is, where its shoreline and backshore sit and move, how much sand it gains or loses, how it
@@ -112,6 +112,14 @@ survey); width and slope; shoreline position and trends; elevation and volume ch
 regime; the erosion warning and hotspots; and the methods and data-quality rules above. Its summary
 opens with the record-wide change on the reference stretch and the current erosion warning, so the
 first sentence is not one-sided.
+
+Every report credits the surveys to the organisations that flew and processed them and to the
+programs that funded them, read from each survey's metadata (`Organisation`, `Record Funded
+Programmes`): for example "contributed by Deakin University under the Victorian Coastal Monitoring
+Program (VCMP), funded by the Department of Energy, Environment and Climate Action". The National
+Coastal Drone Program coordinates, archives and analyses the surveys; it does not fly them, and a
+report never says it did. A survey with no organisation in its metadata is counted as "without
+contributor metadata" rather than credited to anyone.
 
 ## References
 

@@ -1,6 +1,6 @@
 # Naming convention
 
-> **Locked revision 5.01b** (2026-10-28) · status: **Adopted** · page last revised in 5.00 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/naming-convention.md)
+> **Locked revision 5.02** (2026-11-06) · status: **Adopted** · page last revised in 5.02 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/naming-convention.md)
 
 ## Survey directories
 
@@ -105,8 +105,9 @@ SFTP), so naming is correct by construction and the Gadi QA/QC pipeline does
 not rename again — doing so would break the audit trail.
 
 Other delivered files keep their names: crop polygons (VCMP's
-`..._crop_GDA94_Z55.DXF/.KML`) go to L4 as the area of interest, and GCP files,
-logs and reports keep the contributor's names in their L0 folders.
+`..._crop_GDA94_Z55.DXF/.KML`) go to `L0/L0Ancillary` as a processing input,
+and GCP files, logs and reports keep the contributor's names in their L0
+folders.
 
 ## L3 products
 
