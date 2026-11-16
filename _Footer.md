@@ -1,1 +1,1 @@
-NCDP Data Standards and Procedures · revision 5.02 (2026-11-06) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [doi:10.5281/zenodo.23127540](https://doi.org/10.5281/zenodo.23127540) · ncdp@deakin.edu.au
+NCDP Data Standards and Procedures · revision 5.03 (2026-11-16) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [doi:10.5281/zenodo.23127540](https://doi.org/10.5281/zenodo.23127540) · ncdp@deakin.edu.au

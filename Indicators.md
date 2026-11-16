@@ -1,6 +1,6 @@
 # Coastal change indicators (L4) and site reports
 
-> **Locked revision 5.02** (2026-11-06) · status: **Provisional** · page last revised in 5.02 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
+> **Locked revision 5.03** (2026-11-16) · status: **Provisional** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
 
 The L4 products turn every archived survey of a location into decision-ready indicators: where the
 beach is, where its shoreline and backshore sit and move, how much sand it gains or loses, how it
@@ -11,7 +11,7 @@ so locations can be compared. Results are shown on the Data map at
 [ncdp.auscope.org.au/data](https://ncdp.auscope.org.au/data) and in the site reports.
 
 Every run recomputes the whole record of a location from the archived surveys; nothing is updated
-incrementally. The full program is rerun on the first day of each month.
+incrementally. The full program is rerun every week (Saturday night, Australian Eastern time).
 
 ## The common basis
 
@@ -31,11 +31,35 @@ every transect with that date's water masked. A transect counts on a date only w
 its envelope segment is covered by the DSM and at least half of that is not water. A point more than
 2.5 m from its own median across dates is excluded on that date.
 
+## The shoreline datum
+
+The shoreline proxy is the **mean high water springs** contour in AHD. On the open coast wave setup
+lifts the morphological shoreline above MHWS, which is why the Victorian convention of 1.0 m AHD on the
+open coast and 0.5 m AHD in Port Phillip Bay works. To keep locations comparable, the datum is one
+fixed value per **class**, decided by two physical parameters recorded for every location:
+
+| Tidal regime (spring range) | Sheltered (enclosed bay, fetch-limited) | Open coast (ocean swell) |
+|---|---|---|
+| **Microtidal** < 2 m | 0.5 m AHD | 1.0 m AHD |
+| **Mesotidal** 2–4 m | MHWS, rounded to 0.5 m | MHWS + 0.5 m setup, rounded to 0.5 m |
+| **Macrotidal** > 4 m | MHWS, rounded to 0.5 m | MHWS + 0.5 m setup, rounded to 0.5 m |
+
+The Victorian classes follow DEECA's own designation of every VCMP site (VCMP Sites Data Product,
+March 2024: Open Coast or Bay) with the spring tidal range from the VCMP site descriptions: the Port
+Phillip Bay and Western Port sites are sheltered (0.5 m AHD), every other Victorian site is open coast
+(1.0 m AHD). Cowes and Flinders in Western Port are mesotidal, so there the 0.5 m is recorded as an
+override of the rule, with the reason, rather than as its result. Other states default to microtidal and
+open until classed. The class, its parameters and where they came from are kept per location
+(Admin → Archive → Locations), every indicator file records the datum used, and the site report states
+it ("0.5 m AHD (microtidal, sheltered)"). A change of class recomputes the location's whole record;
+different datums are never mixed within a location. An override of the rule for one location is
+possible but must carry a reason, and the report says the datum was set for that location.
+
 ## Position, width and slope
 
 | Indicator | Definition |
 |---|---|
-| **S1 shoreline** | First crossing of **1.0 m AHD** walking seaward from the dune-toe baseline. Position in metres from the baseline. Reason codes: crossing, above (dry beach beyond the envelope edge; censored), below (whole transect under the datum), nodata; multiple crossings are counted and flagged. |
+| **S1 shoreline** | First crossing of the location's **shoreline datum** walking seaward from the dune-toe baseline (see *The shoreline datum* below). Position in metres from the baseline. Reason codes: crossing, above (dry beach beyond the envelope edge; censored), below (whole transect under the datum), nodata; multiple crossings are counted and flagged. |
 | **S2 backshore** | First crossing of **2.5 m AHD**, sampling each transect from 50 m landward of the envelope: about the dune toe or the foot of a structure. |
 | **S6 beach width** | Distance from the dune-toe baseline to the shoreline, i.e. the S1 position. |
 | **S5 beach slope** | Linear fit to the valid profile. |
@@ -112,6 +136,37 @@ survey); width and slope; shoreline position and trends; elevation and volume ch
 regime; the erosion warning and hotspots; and the methods and data-quality rules above. Its summary
 opens with the record-wide change on the reference stretch and the current erosion warning, so the
 first sentence is not one-sided.
+
+Each report comes in two versions, chosen when it is requested:
+
+- **Technical report**: everything above, with the methods, tables and data-quality notes, for councils,
+  engineers and consultants. Sections can be chosen; the site and its surveys and the methods are always
+  included.
+- **Overview**: two to three pages in plain language for community groups and the public, built from the
+  same numbers: what is happening at the beach (shoreline movement in metres a year, beach width then and
+  now), the erosion warning in the indicator's own words (*low*, *moderate*, *high*, so the two versions are
+  never read as different assessments), where it is changing most, what this means and does not, and how
+  the surveys are made and by whom.
+
+### Indicator data
+
+Every location's indicators are also published as data, in its location-level `L4` folder
+(`<State>/<Location>/L4/` in the archive) and on the site's Analysis page, as one download,
+`<Location>_L4_data.zip`:
+
+| File | Contents |
+|---|---|
+| `<Location>_L4.gpkg` | GeoPackage with every layer: envelope, transects with their metrics, shoreline and backshore points and lines per date, hotspots |
+| `shapefiles/` | The same layers as shapefiles (field names cut to 10 characters, so the GeoPackage and CSVs keep the full names) |
+| `csv/transects.csv` | One row per transect: chainage, tier, long- and short-term shoreline trends, latest position, backshore trend, net elevation and volume change, r-BCD, regime |
+| `csv/shoreline_positions.csv`, `csv/backshore_positions.csv` | Transect × survey date: position and reason code |
+| `csv/survey_metrics.csv` | One row per survey: median beach width and slope, valid transects, median shoreline position |
+| `csv/hotspots.csv` | D2 hotspots, when scored |
+| `csv/site_summary.csv` | Record-wide values, the shoreline datum and its class, and the erosion warning with its status and statistics |
+| `reports/` | The technical report and the overview (PDF) |
+| `README.txt` | What each file and column is, units, datum, method, citation; and what is not included, and why |
+
+All in GDA2020 / MGA (the location's zone), heights in metres AHD.
 
 Every report credits the surveys to the organisations that flew and processed them and to the
 programs that funded them, read from each survey's metadata (`Organisation`, `Record Funded
