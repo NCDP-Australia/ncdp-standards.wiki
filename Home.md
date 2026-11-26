@@ -1,6 +1,6 @@
 # NCDP Data Standards and Procedures
 
-> **Locked revision 5.03** (2026-11-16) · metadata schema v5.0 · [cite (DOI 10.5281/zenodo.23127540)](https://doi.org/10.5281/zenodo.23127540) · [Changelog](Changelog)
+> **Locked revision 5.04** (2026-11-27) · metadata schema v5.0 · [cite (DOI 10.5281/zenodo.23127540)](https://doi.org/10.5281/zenodo.23127540) · [Changelog](Changelog)
 
 The **National Coastal Drone Program (NCDP)** is a nationally coordinated archive of UAV coastal survey
 data, coordinated by Deakin University and funded by AuScope through NCRIS. These pages are its data
@@ -21,7 +21,7 @@ Data and maps: [ncdp.auscope.org.au](https://ncdp.auscope.org.au).
 
 | Page | Status | Last revised |
 |---|---|---|
-| [Data structure and processing levels](Data-Structure) | Adopted | 5.03 |
+| [Data structure and processing levels](Data-Structure) | Adopted | 5.04 |
 | [Naming convention](Naming-Convention) | Adopted | 5.03 |
 | [Metadata schema (v5.0)](Metadata-Schema) | Adopted | 5.00 |
 
@@ -29,7 +29,7 @@ Data and maps: [ncdp.auscope.org.au](https://ncdp.auscope.org.au).
 
 | Page | Status | Last revised |
 |---|---|---|
-| [Submitting a survey](Submitting-Data) | Adopted | 5.03 |
+| [Submitting a survey](Submitting-Data) | Adopted | 5.04 |
 
 ## Quality assurance
 
@@ -41,7 +41,7 @@ Data and maps: [ncdp.auscope.org.au](https://ncdp.auscope.org.au).
 
 | Page | Status | Last revised |
 |---|---|---|
-| [Coastal change indicators (L4) and site reports](Indicators) | Provisional — Thresholds and the reference-stretch rules may be tuned as more locations are processed. | 5.03 |
+| [Coastal change indicators (L4) and site reports](Indicators) | Provisional — Thresholds and the reference-stretch rules may be tuned as more locations are processed. | 5.04 |
 
 ## How to cite
 

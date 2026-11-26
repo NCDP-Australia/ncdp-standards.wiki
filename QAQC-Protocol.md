@@ -1,6 +1,6 @@
 # QA/QC protocol
 
-> **Locked revision 5.03** (2026-11-16) · status: **Adopted** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/qaqc-protocol.md)
+> **Locked revision 5.04** (2026-11-27) · status: **Adopted** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/qaqc-protocol.md)
 
 One protocol, two engines. The Nirin VM validates a submission's *content* at
 the moment it is offered; Gadi validates that it *arrived intact* and that the
