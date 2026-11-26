@@ -1,6 +1,6 @@
 # NCDP Field Manual
 
-> **Locked revision 5.04** (2026-11-27) · status: **Adopted** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/field-manual.md)
+> **Locked revision 5.05** (2026-11-27) · status: **Adopted** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/field-manual.md)
 
 This document has been prepared by Dr Blake Allan, Dr Siegmund Nuyts and Dr Daniel Ierodiaconou from Deakin University, Victoria Australia, as a field manual for drone operations for the National Coastal Drone Program (NCDP). The NCDP will enhance our capability to monitor coastline change in the critical land-sea interface on a national-scale where 85% of Australian population resides. We have developed a national-scale coastline monitoring program utilising low-cost data collection methods to complement the implementation of the Coastal Reference Sites (CRSs).
 
