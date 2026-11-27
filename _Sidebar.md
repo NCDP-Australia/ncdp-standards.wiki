@@ -19,4 +19,4 @@
 
 [Changelog](Changelog)
 
-_Revision 5.05_
+_Revision 5.06_

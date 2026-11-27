@@ -1,6 +1,6 @@
 # Coastal change indicators (L4) and site reports
 
-> **Locked revision 5.05** (2026-11-27) · status: **Provisional** · page last revised in 5.05 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
+> **Locked revision 5.06** (2026-11-27) · status: **Provisional** · page last revised in 5.06 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/indicators.md) · Thresholds and the reference-stretch rules may be tuned as more locations are processed.
 
 The L4 products turn every archived survey of a location into decision-ready indicators: where the
 beach is, where its shoreline and backshore sit and move, how much sand it gains or loses, how it
@@ -73,7 +73,7 @@ possible but must carry a reason, and the report says the datum was set for that
 
 | Indicator | Definition |
 |---|---|
-| **C1 mean elevation change (MEC)** | Mean height difference over every point inside the envelope covered by both DSMs and not under water on either date. Transect pairs with \|MEC\| > 1.0 m are not a beach process: excluded and counted. Cumulative MEC is the running sum. |
+| **C1 mean elevation change (MEC)** | Mean height difference over every point inside the envelope covered by both DSMs and not under water on either date. Transect pairs with \|MEC\| > 1.0 m are not a beach process: excluded and counted. Where at least 5 neighbouring transects over at least 50 m exceed it in the same direction between the same two surveys, the run is listed as possibly real change (beach works such as nourishment or scraping, a slip, a large natural change); it stays out unless the works are recorded in the site settings, in which case it is kept as real change. Cumulative MEC is the running sum. |
 | **C2 unit volume** | Profile area above **0 m AHD** per metre of beach. Change between consecutive surveys is summed over points valid on both dates, so coverage differences do not read as change; the trend is a linear fit of the cumulative change. Site totals multiply by the transect spacing. The trend is a straight least-squares line. |
 | **C4 shoreline trend** | Per transect, where it has a crossing on at least 5 dates spanning a year. **Long term:** linear trend over the whole record with the annual cycle removed (sine/cosine term; plain linear below 6 dates). **Short term:** plain linear trend over the last two complete calendar years (McCarroll et al., 2024); it describes those years and is not a projection. |
 | **C5 behavioural regime (r-BCD)** | Point elevation changes of every survey pair are put into five equal-frequency classes over the location. Per transect r-BCD = 100 × (share in the two erosional classes − share in the two accretional classes) (Pucino et al., 2021). National class edges −9, −3, 3, 9 give five regimes from strongly accretional to strongly erosional; a transect needs at least a third of the pairs. Net change and behaviour need not agree. |
@@ -229,9 +229,9 @@ contributor metadata" rather than credited to anyone.
 
 ## References
 
-- Bishop-Taylor, R., Phillips, C., Sagar, S., Newey, V., & Sutterley, T. (2025). eo-tides: Tide modelling tools for large-scale satellite Earth observation analysis. *Journal of Open Source Software*.
+- Bishop-Taylor, R., Phillips, C., Sagar, S., Newey, V., & Sutterley, T. (2025). eo-tides: Tide modelling tools for large-scale satellite Earth observation analysis. *Journal of Open Source Software*, 10(109), 7786. https://doi.org/10.21105/joss.07786
 - Bishop-Taylor, R., Nanson, R., Sagar, S., & Lymburner, L. (2021). Mapping Australia's dynamic coastline at mean sea level using three decades of Landsat imagery. *Remote Sensing of Environment*, 267, 112734. https://doi.org/10.1016/j.rse.2021.112734
-- Durrant, T., Greenslade, D., Hemer, M., & Trenham, C. (2014). *A global wave hindcast focussed on the Central and South Pacific*. CAWCR Technical Report No. 070. Centre for Australian Weather and Climate Research. Data: CAWCR Wave Hindcast, CSIRO, https://doi.org/10.4225/08/523168703DCC5
+- Durrant, T., Greenslade, D., Hemer, M., & Trenham, C. (2014). *A global wave hindcast focussed on the Central and South Pacific*. CAWCR Technical Report No. 070. Centre for Australian Weather and Climate Research. Data: Durrant, T., Hemer, M., Smith, G., Trenham, C., & Greenslade, D. (2020). *CAWCR Wave Hindcast – Aggregated Collection* (v5). CSIRO. http://hdl.handle.net/102.100.100/137152
 - Hague, B. S., Jones, D. A., Trewin, B., Jakob, D., Murphy, B. F., Martin, D. J., & Braganza, K. (2022). ANCHORS: A multi-decadal tide gauge dataset to monitor Australian relative sea level changes. *Geoscience Data Journal*, 9(2). https://doi.org/10.1002/gdj3.136. Data: https://doi.org/10.25914/6142dff37250b
 - Hart-Davis, M. G., Piccioni, G., Dettmering, D., Schwatke, C., Passaro, M., & Seitz, F. (2021). EOT20: a global ocean tide model from multi-mission satellite altimetry. *Earth System Science Data*, 13, 3869–3884. https://doi.org/10.5194/essd-13-3869-2021
 - McCarroll, R. J., Kennedy, D. M., Liu, J., Allan, B., & Ierodiaconou, D. (2024). Design and application of coastal erosion indicators using satellite and drone data for a regional monitoring program. *Ocean & Coastal Management*, 253, 107146. https://doi.org/10.1016/j.ocecoaman.2024.107146
