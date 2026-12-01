@@ -1,6 +1,6 @@
 # Submitting a survey
 
-> **Locked revision 5.06** (2026-11-27) · status: **Adopted** · page last revised in 5.04 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/submitting-data.md)
+> **Locked revision 5.07** (2026-12-02) · status: **Adopted** · page last revised in 5.07 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/submitting-data.md)
 
 ## Who can submit
 
@@ -148,6 +148,19 @@ Every survey is either **Open** or **Restricted**.
   and any preview made from them are not. Export the point cloud without
   colour: at drone densities a coloured point cloud shows almost as much as
   the orthomosaic.
+
+Restricted surveys are held under the
+[CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples):
+Collective benefit, Authority to control, Responsibility and Ethics. Their
+survey and site pages say so. Anyone who wants access to what is not
+published, or wants to use a Restricted survey, emails
+[ncdp@deakin.edu.au](mailto:ncdp@deakin.edu.au) with the survey ID; the NCDP
+team passes the request on to the data custodians, who decide.
+
+Restricted surveys, and surveys from the areas of these agreements, are kept
+in a separate restricted archive at NCI, apart from the program's open archive,
+and are never published from there. Only the DSM and the uncoloured point cloud
+are copied into the open archive, once the NCDP team has reviewed the survey.
 
 The portal checks each survey's location against the areas covered by these
 agreements. If you submit a survey from such an area as Open, you'll see a

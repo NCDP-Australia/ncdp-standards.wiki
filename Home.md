@@ -1,6 +1,6 @@
 # NCDP Data Standards and Procedures
 
-> **Locked revision 5.06** (2026-11-27) · metadata schema v5.0 · [cite (DOI 10.5281/zenodo.23127540)](https://doi.org/10.5281/zenodo.23127540) · [Changelog](Changelog)
+> **Locked revision 5.07** (2026-12-02) · metadata schema v5.0 · [cite (DOI 10.5281/zenodo.23127540)](https://doi.org/10.5281/zenodo.23127540) · [Changelog](Changelog)
 
 The **National Coastal Drone Program (NCDP)** is a nationally coordinated archive of UAV coastal survey
 data, coordinated by Deakin University and funded by AuScope through NCRIS. These pages are its data
@@ -29,7 +29,7 @@ Data and maps: [ncdp.auscope.org.au](https://ncdp.auscope.org.au).
 
 | Page | Status | Last revised |
 |---|---|---|
-| [Submitting a survey](Submitting-Data) | Adopted | 5.04 |
+| [Submitting a survey](Submitting-Data) | Adopted | 5.07 |
 
 ## Quality assurance
 

@@ -1,6 +1,6 @@
 # Naming convention
 
-> **Locked revision 5.06** (2026-11-27) · status: **Adopted** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/naming-convention.md)
+> **Locked revision 5.07** (2026-12-02) · status: **Adopted** · page last revised in 5.03 · [draft and history](https://github.com/NCDP-Australia/ncdp-standards/blob/main/docs/naming-convention.md)
 
 ## Names THREDDS can serve
 
